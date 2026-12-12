@@ -145,6 +145,8 @@ code {
 }
 .btn.primary:hover { filter: brightness(1.06); }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.danger { color: #ff9aa4; border-color: rgba(255, 93, 108, .35); }
+.btn.danger:hover { background: rgba(255, 93, 108, .12); }
 
 /* ── 차수 매트릭스 ───────────────────────────────────────── */
 .matrix-wrap {

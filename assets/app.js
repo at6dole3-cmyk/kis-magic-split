@@ -584,7 +584,8 @@
       '</div>');
     out.push('<div class="row"><button class="btn primary sm" id="drSave">설정 저장</button>' +
       '<button class="btn ghost sm" id="drManual">체결 입력</button>' +
-      '<button class="btn ghost sm" id="drStart">1차 매수 시작</button></div>');
+      '<button class="btn ghost sm" id="drStart">1차 매수 시작</button>' +
+      '<button class="btn ghost sm danger" id="drDelete">종목 삭제</button></div>');
 
     out.push('<div class="section-title" style="margin:6px 0 0"><span>차수 현황 (1–' + cfg.max_step + ')</span>' +
       '<small>누르면 그 차수로 체결 입력</small></div>');
@@ -1041,6 +1042,18 @@
         return;
       }
       if (ev.target.closest('#drStart')) { startFirst(sym); return; }
+      if (ev.target.closest('#drDelete')) {
+        if (!window.confirm(sym + ' 종목을 목록에서 뺄까요?\n(체결 기록은 state/positions.json 에 남습니다)')) return;
+        S.settings.symbols = S.settings.symbols.filter(function (c) { return c.symbol !== sym; });
+        delete S.positions.symbols[sym];
+        persistSettings('chore(settings): 종목 삭제 ' + sym).then(function (ok) {
+          if (!ok) return;
+          closeDrawer();
+          renderAll();
+          toast(sym + ' 종목을 삭제했습니다.');
+        });
+        return;
+      }
       var stepEl = ev.target.closest('.step');
       if (stepEl) {
         var idx = Number(stepEl.dataset.step);
