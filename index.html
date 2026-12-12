@@ -219,12 +219,13 @@
       <section class="block">
         <h3>체결 알림 <small>엔진이 주문할 때 메시지를 보냅니다</small></h3>
         <ul class="notify-list">
+          <li><b>GitHub Issue <small style="font-weight:400">— 준비물 없음</small></b><span>Variables <code>NOTIFY_GITHUB_ISSUE=true</code> 하나면 체결마다 저장소 Issue → GitHub 알림 메일</span></li>
           <li><b>텔레그램</b><span><code>TELEGRAM_BOT_TOKEN</code> · <code>TELEGRAM_CHAT_ID</code></span></li>
           <li><b>디스코드 / 슬랙 웹훅</b><span><code>NOTIFY_WEBHOOK_URL</code></span></li>
           <li><b>이메일</b><span><code>SMTP_HOST</code> · <code>SMTP_USER</code> · <code>SMTP_PASS</code> · <code>NOTIFY_EMAIL</code></span></li>
         </ul>
         <div class="row">
-          <a class="btn ghost sm" id="btnSecrets" href="https://github.com/at6dole3-cmyk/kis-magic-split-engine/settings/secrets/actions" target="_blank" rel="noopener">Secrets 등록 화면</a>
+          <a class="btn ghost sm" id="btnSecrets" href="https://github.com/at6dole3-cmyk/kis-magic-split-engine/settings/secrets/actions" target="_blank" rel="noopener">보안키·변수 등록 화면</a>
         </div>
         <p class="gh-status" id="notifyStatus"></p>
       </section>

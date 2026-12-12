@@ -324,7 +324,7 @@
     var run = S.run;
     if (!run || !run.notify) return '엔진 실행 기록이 아직 없습니다.';
     var ch = run.notify.channels || [];
-    if (!ch.length) return '알림 채널이 설정되지 않았습니다(Secrets 미등록).';
+    if (!ch.length) return '알림 채널이 설정되지 않았습니다(Secrets 미등록) — GitHub Issue 알림은 Variables NOTIFY_GITHUB_ISSUE=true 로 켝니다.';
     return '최근 실행 ' + fmtTime(run.run_at) + ' · 채널: ' + ch.join(', ') +
       ' · 성공 ' + M.num(run.notify.sent) + ' / 실패 ' + M.num(run.notify.failed);
   }
