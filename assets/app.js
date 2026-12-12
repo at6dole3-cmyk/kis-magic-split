@@ -116,7 +116,7 @@
             side: 'BUY', qty: qty, price: entry,
             fee_usd: M.round(fees.buyFee(entry, qty)), realized_pnl_usd: null,
             status: 'dry_run', mode: 'PAPER', source: 'auto',
-            order_id: st.order_id, note: '2차 이하 하락 매수'
+            order_id: st.order_id, note: k === 1 ? '1차 시장 진입' : '하락 트리거 매수'
           });
         }
         steps.push(st);
