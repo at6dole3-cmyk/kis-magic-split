@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:21:03.553Z",
+  "updated_at": "2026-12-14T16:21:11.645Z",
   "mode": {
     "env": "PAPER",
     "dry_run": true
@@ -53,7 +53,7 @@
       "target_pct": 2.5,
       "max_step": 10,
       "sizing": "amount",
-      "first_amount_usd": 300,
+      "first_amount_usd": 3000,
       "step_factor": 1,
       "first_entry": {
         "mode": "market",
