@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:21:11.645Z",
+  "updated_at": "2026-12-14T16:21:36.643Z",
   "mode": {
     "env": "PAPER",
     "dry_run": true
@@ -65,12 +65,12 @@
       "symbol": "SOXX",
       "name": "미국 반도체 ETF (iShares)",
       "exchange": "NASD",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 6,
       "base_mode": "prev",
       "target_pct": 5.5,
-      "max_step": 7,
+      "max_step": 10,
       "sizing": "amount",
       "first_amount_usd": 2900,
       "step_factor": 1,
