@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:20:58.320Z",
+  "updated_at": "2026-12-14T16:21:03.553Z",
   "mode": {
     "env": "PAPER",
     "dry_run": true
@@ -46,7 +46,7 @@
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
       "exchange": "AMEX",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 2.5,
       "base_mode": "prev",
