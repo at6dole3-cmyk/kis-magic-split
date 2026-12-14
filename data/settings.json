@@ -46,7 +46,7 @@
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
       "exchange": "AMEX",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 2.0,
       "base_mode": "prev",
@@ -62,80 +62,23 @@
       "note": "M 모드(알림만)"
     },
     {
-      "symbol": "MAGS",
-      "name": "라운드힐 매그니피센트7 ETF",
-      "exchange": "AMEX",
-      "auto": true,
-      "enabled": true,
-      "drop_pct": 2.5,
-      "base_mode": "prev",
-      "target_pct": 4.0,
-      "max_step": 10,
-      "sizing": "amount",
-      "first_amount_usd": 300,
-      "step_factor": 1.0,
-      "first_entry": {
-        "mode": "market",
-        "price": null
-      },
-      "note": ""
-    },
-    {
-      "symbol": "BOTZ",
-      "name": "글로벌 X 로보틱스 ETF",
+      "symbol": "SOXX",
+      "name": "미국 반도체 ETF (iShares)",
       "exchange": "NASD",
       "auto": true,
       "enabled": true,
-      "drop_pct": 2.0,
+      "drop_pct": 5.5,
       "base_mode": "prev",
-      "target_pct": 3.0,
+      "target_pct": 6.5,
       "max_step": 7,
       "sizing": "amount",
-      "first_amount_usd": 200,
+      "first_amount_usd": 2900.0,
       "step_factor": 1.0,
       "first_entry": {
         "mode": "market",
         "price": null
       },
-      "note": ""
-    },
-    {
-      "symbol": "QLD",
-      "name": "프로셰어즈 QQQ 2배 ETF",
-      "exchange": "AMEX",
-      "auto": true,
-      "enabled": true,
-      "drop_pct": 3.0,
-      "base_mode": "prev",
-      "target_pct": 4.0,
-      "max_step": 10,
-      "sizing": "amount",
-      "first_amount_usd": 200,
-      "step_factor": 1.0,
-      "first_entry": {
-        "mode": "market",
-        "price": null
-      },
-      "note": "레버리지 — 변동성 큼"
-    },
-    {
-      "symbol": "TQQQ",
-      "name": "프로셰어즈 QQQ 3배 ETF",
-      "exchange": "NASD",
-      "auto": true,
-      "enabled": true,
-      "drop_pct": 3.5,
-      "base_mode": "prev",
-      "target_pct": 5.0,
-      "max_step": 10,
-      "sizing": "amount",
-      "first_amount_usd": 150,
-      "step_factor": 1.0,
-      "first_entry": {
-        "mode": "market",
-        "price": null
-      },
-      "note": "레버리지 — 소액만"
+      "note": "미국 반도체 ETF"
     }
   ]
 }
