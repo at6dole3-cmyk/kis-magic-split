@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T06:01:42+09:00",
+  "updated_at": "2026-12-15T06:02:42+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -184,7 +184,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-15T06:01:30+09:00"
+      "last_run_at": "2026-12-15T06:02:30+09:00"
     },
     "SPY": {
       "symbol": "SPY",
@@ -327,7 +327,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-15T06:01:30+09:00"
+      "last_run_at": "2026-12-15T06:02:30+09:00"
     },
     "SOXX": {
       "symbol": "SOXX",
@@ -470,7 +470,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-15T06:01:30+09:00"
+      "last_run_at": "2026-12-15T06:02:30+09:00"
     }
   },
   "history": [],
@@ -482,21 +482,21 @@
       "rmnd_dqty": 140,
       "rmnd_clcd": "1",
       "hldg_pric": 658.1347,
-      "now_pric": 631.8,
+      "now_pric": 631.74,
       "raw": {
         "cano": "69408635",
         "acnt_prdt_cd": "01",
         "prdt_type_cd": "512",
         "ovrs_pdno": "QQQ",
         "ovrs_item_name": "INVESCO QQQ TRUST",
-        "frcr_evlu_pfls_amt": "-3686.864400",
-        "evlu_pfls_rt": "-4.00",
+        "frcr_evlu_pfls_amt": "-3695.264400",
+        "evlu_pfls_rt": "-4.01",
         "pchs_avg_pric": "658.1347",
         "ovrs_cblc_qty": "140",
         "ord_psbl_qty": "140",
         "frcr_pchs_amt1": "92138.86440",
-        "ovrs_stck_evlu_amt": "88452.00000000",
-        "now_pric2": "631.800000",
+        "ovrs_stck_evlu_amt": "88443.60000000",
+        "now_pric2": "631.740000",
         "tr_crcy_cd": "USD",
         "ovrs_excg_cd": "NASD",
         "loan_type_cd": "10",
