@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:20:39.787Z",
+  "updated_at": "2026-12-14T16:20:58.320Z",
   "mode": {
     "env": "PAPER",
     "dry_run": true
@@ -51,7 +51,7 @@
       "drop_pct": 2.5,
       "base_mode": "prev",
       "target_pct": 2.5,
-      "max_step": 7,
+      "max_step": 10,
       "sizing": "amount",
       "first_amount_usd": 300,
       "step_factor": 1,
