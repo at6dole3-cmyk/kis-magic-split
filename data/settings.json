@@ -21,7 +21,7 @@
     "enabled": true,
     "note": "매수·매도 0.85~1.25배 좁은 가변(20일선 위/아래)"
   },
-  "price_buffer_pct": 0.3,
+  "price_buffer_pct": 0.0,
   "notify_events": [
     "buy",
     "sell"
