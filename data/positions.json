@@ -249,15 +249,15 @@
         },
         {
           "step": 5,
-          "status": "empty",
-          "entry_price": 0.0,
-          "qty": 0,
-          "cost_usd": 0.0,
-          "target_price": 0.0,
+          "status": "filled",
+          "entry_price": 701.56,
+          "qty": 4,
+          "cost_usd": 2806.24,
+          "target_price": 719.1,
           "net_pct": 0.0,
-          "opened_at": "",
+          "opened_at": "2026-12-15T09:34:00+09:00",
           "order_id": "",
-          "source": "",
+          "source": "manual",
           "simulated": false
         },
         {
@@ -327,7 +327,12 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-15T06:41:18+09:00"
+      "last_run_at": "2026-12-15T06:41:18+09:00",
+      "manual_lock": false,
+      "manual_lock_reason": "",
+      "manual_lock_at": "",
+      "qty_mismatch_warning": "",
+      "expected_qty": 19
     },
     "SOXX": {
       "symbol": "SOXX",
@@ -473,7 +478,27 @@
       "last_run_at": "2026-12-15T06:41:18+09:00"
     }
   },
-  "history": [],
+  "history": [
+    {
+      "id": "20261215093400-SPY-5-BUY-manual",
+      "at": "2026-12-15T09:34:00+09:00",
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "step": 5,
+      "side": "BUY",
+      "qty": 4,
+      "price": 701.56,
+      "fee_usd": 2.52,
+      "realized_pnl_usd": null,
+      "status": "filled",
+      "mode": "REAL",
+      "source": "manual",
+      "order_id": "",
+      "note": "2026-12-15 09:34 한투 체결안내 수동 반영",
+      "dry_run": false,
+      "notified": true
+    }
+  ],
   "last_run": {},
   "account_holdings": [
     {
