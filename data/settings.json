@@ -2,8 +2,8 @@
   "version": 1,
   "updated_at": "2026-12-14T16:21:36.643Z",
   "mode": {
-    "env": "PAPER",
-    "dry_run": true
+    "env": "REAL",
+    "dry_run": false
   },
   "fees": {
     "buy_pct": 0.09,
@@ -27,7 +27,7 @@
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
       "exchange": "NASD",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 3,
       "base_mode": "prev",
@@ -46,7 +46,7 @@
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
       "exchange": "AMEX",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 2.5,
       "base_mode": "prev",
@@ -65,7 +65,7 @@
       "symbol": "SOXX",
       "name": "미국 반도체 ETF (iShares)",
       "exchange": "NASD",
-      "auto": false,
+      "auto": true,
       "enabled": true,
       "drop_pct": 6,
       "base_mode": "prev",
