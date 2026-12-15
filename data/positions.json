@@ -535,20 +535,20 @@
   "history": [
     {
       "id": "20261215162047-SPY-5-BUY-1",
-      "at": "2026-12-15T16:20:47+09:00",
+      "at": "2026-12-15T09:34:00+09:00",
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
       "step": 5,
       "side": "BUY",
       "qty": 4,
-      "price": 665.09,
-      "fee_usd": 2.39,
+      "price": 701.56,
+      "fee_usd": 2.52,
       "realized_pnl_usd": null,
       "status": "filled",
       "mode": "REAL",
       "source": "manual",
       "order_id": "",
-      "note": "수동 매수 자동 반영(5차 빈 차수)",
+      "note": "수동 매수 실체결 반영 (09:34 · $701.56)",
       "dry_run": false,
       "notified": false
     }
