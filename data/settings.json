@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T04:33:10.460Z",
+  "updated_at": "2026-12-15T10:43:30.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -21,7 +21,7 @@
     "enabled": true,
     "note": "매수·매도 0.85~1.25배 좁은 가변(20일선 위/아래)"
   },
-  "price_buffer_pct": 0,
+  "price_buffer_pct": 0.0,
   "notify_events": [
     "buy",
     "sell"
@@ -33,9 +33,9 @@
       "exchange": "NASD",
       "auto": true,
       "enabled": true,
-      "drop_pct": 3,
+      "drop_pct": 3.0,
       "base_mode": "prev",
-      "target_pct": 3,
+      "target_pct": 3.0,
       "max_step": 12,
       "sizing": "amount",
       "first_amount_usd": 3000,
@@ -52,9 +52,9 @@
       "exchange": "AMEX",
       "auto": true,
       "enabled": true,
-      "drop_pct": 2,
+      "drop_pct": 2.0,
       "base_mode": "prev",
-      "target_pct": 3,
+      "target_pct": 2.0,
       "max_step": 10,
       "sizing": "amount",
       "first_amount_usd": 3000,
@@ -71,9 +71,9 @@
       "exchange": "NASD",
       "auto": true,
       "enabled": true,
-      "drop_pct": 5,
+      "drop_pct": 5.0,
       "base_mode": "prev",
-      "target_pct": 5,
+      "target_pct": 5.0,
       "max_step": 10,
       "sizing": "amount",
       "first_amount_usd": 2900,
