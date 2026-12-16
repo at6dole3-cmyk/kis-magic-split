@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:02:10.821Z",
+  "updated_at": "2026-12-16T15:16:06.222Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -52,7 +52,7 @@
       "exchange": "AMEX",
       "auto": true,
       "enabled": true,
-      "drop_pct": 2.5,
+      "drop_pct": 2,
       "base_mode": "prev",
       "target_pct": 3,
       "max_step": 10,
