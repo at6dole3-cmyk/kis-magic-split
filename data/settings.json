@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:52:09.998Z",
+  "updated_at": "2026-12-17T09:58:46.951Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -35,7 +35,11 @@
       "enabled": true,
       "drop_pct": 3,
       "base_mode": "prev",
-      "target_pct": 100,
+      "target_pct": 3,
+      "step_target_pcts": {
+        "1": 100,
+        "2": 100
+      },
       "max_step": 15,
       "sizing": "amount",
       "first_amount_usd": 3000,
@@ -54,7 +58,10 @@
       "enabled": true,
       "drop_pct": 2,
       "base_mode": "prev",
-      "target_pct": 100,
+      "target_pct": 3,
+      "step_target_pcts": {
+        "1": 100
+      },
       "max_step": 10,
       "sizing": "amount",
       "first_amount_usd": 3000,
@@ -73,7 +80,10 @@
       "enabled": true,
       "drop_pct": 5,
       "base_mode": "prev",
-      "target_pct": 100,
+      "target_pct": 5,
+      "step_target_pcts": {
+        "1": 100
+      },
       "max_step": 15,
       "sizing": "amount",
       "first_amount_usd": 3000,

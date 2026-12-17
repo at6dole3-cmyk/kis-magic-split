@@ -213,6 +213,13 @@
     margin: 0; padding: 5px 10px 7px; background: #f8fafc; border-bottom: 1px solid var(--line);
     font-size: 10.5px; font-weight: 600; color: var(--muted); line-height: 1.45; word-break: keep-all;
   }
+  /* ── 차수별 익절 목표 요약 (1·2차 +100% · 3차~ +3%) ── */
+  .tgt-summary {
+    padding: 6px 10px 7px; background: #fff7ed; border-bottom: 1px solid #fed7aa;
+    font-size: 11px; font-weight: 600; color: #9a3412; line-height: 1.45; word-break: keep-all;
+  }
+  .tgt-summary b { font-weight: 800; color: #c2410c; }
+  .tgt-summary[hidden] { display: none; }
   .btn {
     border: 1px solid var(--line); background: #fff; color: var(--text);
     border-radius: 10px; padding: 10px 14px; font-size: 13.5px; font-weight: 700;
@@ -1208,6 +1215,7 @@
         <span>익절<input id="batchTgt" type="number" step="0.1" value="5" style="width:36px;padding:3px 2px;border:1px solid var(--line);border-radius:5px;text-align:center;font-weight:700;color:var(--red);font-size:11px;margin-left:2px">%</span>
         <button type="button" id="btnBatchApply" style="border:none;background:#475569;color:#fff;border-radius:6px;padding:4px 8px;font-size:11px;font-weight:700;cursor:pointer">일괄적용</button>
       </div>
+      <div class="tgt-summary" id="scTgtSummary" hidden></div>
       <div class="cfg-steps-list" id="scRows"></div>
       <div class="cfg-booster-card">
         <div class="head">
@@ -2157,7 +2165,7 @@
     var chgEl = document.getElementById("actChg");
     chgEl.textContent = s.price ? ((chg > 0 ? "+" : "") + chg.toFixed(2) + "%") : "-";
     chgEl.className = "num " + signCls(chg);
-    document.getElementById("actSub").textContent = "현재가 " + (s.price ? fUsd(s.price) : "-") + " · -" + c.drop_pct + "% / +" + c.target_pct + "% (" + (c.max_step || 5) + "차)";
+    document.getElementById("actSub").textContent = "현재가 " + (s.price ? fUsd(s.price) : "-") + " · -" + c.drop_pct + "% / " + tgtSummary(c) + " (" + (c.max_step || 5) + "차)";
     openModal("actionModal");
   }
 
@@ -2239,20 +2247,83 @@
       }).join("") + '</tbody></table>';
   }
 
+  // ── 차수별 익절 목표(step_target_pcts) ──────────────────────────────────
+  // 설정의 step_target_pcts({"1": 100, "2": 100}) 를 읽고, 없으면 구버전 step_targets(배열),
+  // 그것도 없으면 종목 기본 target_pct 를 쓴다. 저장은 이 값을 그대로 되돌려 쓴다.
+  function stepTgtPct(c, step) {
+    if (!c) return 0;
+    var n = Number(step);
+    var m = c.step_target_pcts || null;
+    if (m && typeof m === "object") {
+      var v = (m[n] != null) ? m[n] : ((m[String(n)] != null) ? m[String(n)] : null);
+      if (v != null && v !== "") return Number(v);
+    }
+    if (c.step_targets && c.step_targets[n - 1] != null) return Number(c.step_targets[n - 1]);
+    return Number(c.target_pct || 0);
+  }
+
+  function fmtPctVal(v) {
+    var n = Number(v || 0);
+    return (Math.abs(n - Math.round(n)) < 0.005) ? String(Math.round(n)) : n.toFixed(2);
+  }
+
+  // "+100% 1·2차 · +3% 3차~" 처럼 차수 구간별 목표를 한눈에
+  function tgtSummary(c) {
+    var maxN = Math.max(1, Math.round(Number((c && c.max_step) || 5)));
+    var groups = [], byVal = {};
+    for (var s = 1; s <= maxN; s++) {
+      var v = Math.round(stepTgtPct(c, s) * 100) / 100;
+      if (!byVal[v]) { byVal[v] = { v: v, from: s, to: s }; groups.push(byVal[v]); }
+      else byVal[v].to = s;
+    }
+    if (!groups.length) return "";
+    if (groups.length === 1) return "+" + fmtPctVal(groups[0].v) + "%";
+    return groups.map(function (g) {
+      var range = (g.from === g.to) ? (g.from + "차") : (g.from + "·" + g.to + "차");
+      if (g.to === maxN && g.from > 1) range = g.from + "차~";
+      return "+" + fmtPctVal(g.v) + "% " + range;
+    }).join(" · ");
+  }
+
+  // 지금 화면 입력칸에 들어 있는 값으로 만든 임시 설정(저장 전 미리보기용)
+  function scTgtDraft() {
+    var c = (data.settings.symbols || []).find(function (x) { return x.symbol === state.activeSym; }) || {};
+    var maxEl = document.getElementById("scMaxStep");
+    var draft = { max_step: Number((maxEl && maxEl.value) || c.max_step || 5), target_pct: c.target_pct, step_target_pcts: {} };
+    var t1 = document.getElementById("scTgt1");
+    if (t1 && Math.abs(Number(t1.value)) > 0) draft.step_target_pcts["1"] = Math.abs(Number(t1.value));
+    var rows = document.querySelectorAll("#scRows .sc-tgt");
+    for (var i = 0; i < rows.length; i++) {
+      if (rows[i].disabled) continue;
+      var v = Math.abs(Number(rows[i].value));
+      if (v > 0) draft.step_target_pcts[String(i + 2)] = v;   // 행 i = (i+2)차 목표
+    }
+    return draft;
+  }
+
+  function refreshTgtSummary() {
+    var el = document.getElementById("scTgtSummary");
+    if (!el) return;
+    var text = tgtSummary(scTgtDraft());
+    if (!text) { el.hidden = true; el.textContent = ""; return; }
+    el.hidden = false;
+    el.innerHTML = "익절 목표 <b>" + text + "</b> · 마지막 차수 값이 그 이후 차수의 기본값이 됩니다";
+  }
+
   function renderSymCfgRows(c) {
     var maxN = Number(document.getElementById("scMaxStep").value || 10);
     var totalRows = Math.max(maxN, 12);
     var html = '<div class="cfg-step-line" style="justify-content:flex-end;color:var(--muted);padding-right:2px">' +
       '<span style="margin-right:auto;font-weight:700">수동진입</span>' +
       '<span style="font-weight:800;margin-right:4px">1차</span>' +
-      '<div class="st-tgt-box"><input class="tgt" id="scTgt1" type="number" step="0.1" value="' + c.target_pct + '"><span>%수익시 청산</span></div></div>';
+      '<div class="st-tgt-box"><input class="tgt" id="scTgt1" type="number" step="0.1" value="' + fmtPctVal(stepTgtPct(c, 1)) + '"><span>%수익시 청산</span></div></div>';
 
     for (var i = 1; i <= totalRows; i++) {
       var isDisabled = i >= maxN;
       var baseAmt = Number(c.first_amount_usd || c.amount_usd || 700);
       var amt = (c.step_amounts && c.step_amounts[i - 1] != null) ? c.step_amounts[i - 1] : Math.round(baseAmt * Math.pow(c.step_factor || 1, i - 1));
       var drp = (c.step_drops && c.step_drops[i - 1] != null) ? c.step_drops[i - 1] : c.drop_pct;
-      var tgt = (c.step_targets && c.step_targets[i - 1] != null) ? c.step_targets[i - 1] : c.target_pct;
+      var tgt = fmtPctVal(stepTgtPct(c, i + 1));
       html += '<div class="cfg-step-line ' + (isDisabled ? 'disabled' : '') + '">' +
         '<span class="st-lbl">' + i + '차</span>' +
         '<div class="st-drop-box">' +
@@ -2269,6 +2340,7 @@
         '</div></div>';
     }
     document.getElementById("scRows").innerHTML = html;
+    refreshTgtSummary();
   }
 
   function openSymCfg(sym) {
@@ -2305,6 +2377,7 @@
       document.querySelectorAll(".sc-drop").forEach(function (el) { if (!el.disabled && d !== "") el.value = d; });
       document.querySelectorAll(".sc-amt").forEach(function (el) { if (!el.disabled && a !== "") el.value = a; });
       document.querySelectorAll(".sc-tgt").forEach(function (el) { if (!el.disabled && t !== "") el.value = t; });
+      refreshTgtSummary();
       toast("모든 차수에 일괄 적용했습니다. 저장을 누르면 반영됩니다.");
     };
     document.querySelectorAll('input[name="scAdaptive"]').forEach(function (r) {
@@ -2316,16 +2389,21 @@
 
   async function putGitHubFile(repo, path, contentObj, pat) {
     var url = "https://api.github.com/repos/at6dole3-cmyk/" + repo + "/contents/" + path;
-    var g = await fetch(url, { headers: { Authorization: "Bearer " + pat } });
-    if (!g.ok) return false;
-    var meta = await g.json();
     var body = btoa(unescape(encodeURIComponent(JSON.stringify(contentObj, null, 2) + "\n")));
-    var p = await fetch(url, {
-      method: "PUT",
-      headers: { Authorization: "Bearer " + pat, "Content-Type": "application/json" },
-      body: JSON.stringify({ message: "chore(settings): update via web UI", content: body, sha: meta.sha })
-    });
-    return p.ok;
+    // 엔진 워크플로가 같은 파일을 되커밋하면 sha 가 바뀌어 409 가 난다 — sha 를 다시 읽어 한 번 더.
+    for (var attempt = 0; attempt < 2; attempt++) {
+      var g = await fetch(url, { headers: { Authorization: "Bearer " + pat }, cache: "no-store" });
+      if (!g.ok) return false;
+      var meta = await g.json();
+      var p = await fetch(url, {
+        method: "PUT",
+        headers: { Authorization: "Bearer " + pat, "Content-Type": "application/json" },
+        body: JSON.stringify({ message: "chore(settings): update via web UI", content: body, sha: meta.sha })
+      });
+      if (p.ok) return true;
+      if (p.status !== 409 && p.status !== 422) return false;
+    }
+    return false;
   }
 
   async function saveSettingsToGitHub(newSettings) {
@@ -2353,11 +2431,43 @@
     c.max_step = Number(document.getElementById("scMaxStep").value || 5);
     c.auto = document.querySelector('input[name="scAuto"]:checked').value === "true";
     var d1 = document.querySelector(".sc-drop");
-    var t1 = document.getElementById("scTgt1");
     var a1 = document.querySelector(".sc-amt");
     if (d1) c.drop_pct = Math.abs(Number(d1.value || c.drop_pct));
-    if (t1) c.target_pct = Math.abs(Number(t1.value || c.target_pct));
     if (a1) c.first_amount_usd = pNum(a1.value) || c.first_amount_usd;
+    // ── 차수별 익절 목표 저장 ─────────────────────────────────────────────
+    // 화면의 차수 입력칸(1차는 머리행, 2차부터는 각 행)을 그대로 저장한다.
+    // 예전에는 1차 칸 하나만 target_pct 로 저장해서, 1차 100%·나머지 3% 를 넣고 저장하면
+    // 모든 차수가 100% 로 덮였다.
+    // 규칙: 마지막 차수의 값 = 그 이후 차수의 기본값(target_pct),
+    //       거기와 다른 차수만 step_target_pcts 로 남긴다.
+    var perStep = {};
+    var t1 = document.getElementById("scTgt1");
+    if (t1) { var v1 = Math.abs(Number(t1.value)); if (v1 > 0) perStep[1] = v1; }
+    var tgtInputs = document.querySelectorAll("#scRows .sc-tgt");
+    for (var ri = 0; ri < tgtInputs.length; ri++) {
+      if (tgtInputs[ri].disabled) continue;
+      var v = Math.abs(Number(tgtInputs[ri].value));
+      if (v > 0) perStep[ri + 2] = v;
+    }
+    var maxN = Math.max(1, Math.round(Number(c.max_step) || 5));
+    var base = perStep[maxN];
+    if (!(base > 0)) {
+      for (var s = maxN - 1; s >= 1; s--) { if (perStep[s] > 0) { base = perStep[s]; break; } }
+    }
+    if (!(base > 0)) base = Math.abs(Number(c.target_pct)) > 0 ? Math.abs(Number(c.target_pct)) : 3;
+    c.target_pct = base;
+    var oldOver = (c.step_target_pcts && typeof c.step_target_pcts === "object") ? c.step_target_pcts : {};
+    var over = {};
+    Object.keys(perStep).forEach(function (k) {
+      if (Math.abs(perStep[k] - base) > 1e-9) over[String(k)] = perStep[k];
+    });
+    // 화면에 없는(관리차수 밖) 차수별 값은 지우지 않고 그대로 둔다
+    Object.keys(oldOver).forEach(function (k) {
+      if (Number(k) > maxN && over[k] == null && Math.abs(Number(oldOver[k])) > 0) over[k] = Number(oldOver[k]);
+    });
+    if (Object.keys(over).length) c.step_target_pcts = over;
+    else if (c.step_target_pcts) delete c.step_target_pcts;
+    refreshTgtSummary();
     var adSel = document.querySelector('input[name="scAdaptive"]:checked');
     if (adSel) {
       // 엔진은 settings.adaptive.enabled 만 읽는다 — note 등 기존 키는 건드리지 않고 그대로 둔다.
@@ -2408,6 +2518,10 @@
     scModalEl.addEventListener("input", function (e) {
       var t = e.target;
       if (t && ((t.classList && t.classList.contains("sc-drop")) || t.id === "scTgt1")) syncSymCfgAdaptive();
+      if (t && ((t.classList && t.classList.contains("sc-tgt")) || t.id === "scTgt1" || t.id === "scMaxStep")) refreshTgtSummary();
+    });
+    scModalEl.addEventListener("change", function (e) {
+      if (e.target && e.target.id === "scMaxStep") refreshTgtSummary();
     });
   }
 
