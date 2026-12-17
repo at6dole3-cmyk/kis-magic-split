@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:04:53.707Z",
+  "updated_at": "2026-12-17T15:05:23.390Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -40,7 +40,7 @@
         "1": 100,
         "2": 100
       },
-      "max_step": 15,
+      "max_step": 20,
       "sizing": "amount",
       "first_amount_usd": 3000,
       "step_factor": 1,
