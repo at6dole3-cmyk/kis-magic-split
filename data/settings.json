@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:58:46.951Z",
+  "updated_at": "2026-12-17T14:48:00.000Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -45,10 +45,10 @@
       "first_amount_usd": 3000,
       "step_factor": 1,
       "first_entry": {
-        "mode": "market",
+        "mode": "manual",
         "price": null
       },
-      "note": "나스닥100 대표"
+      "note": "나스닥100 대표 · 1차까지 익절되면 새 1차 재진입 차단(12-17, first_entry=manual)"
     },
     {
       "symbol": "SPY",
@@ -67,10 +67,10 @@
       "first_amount_usd": 3000,
       "step_factor": 1,
       "first_entry": {
-        "mode": "market",
+        "mode": "manual",
         "price": null
       },
-      "note": "M 모드(알림만)"
+      "note": "M 모드(알림만) · 1차까지 익절되면 새 1차 재진입 차단(12-17, first_entry=manual)"
     },
     {
       "symbol": "SOXX",
@@ -89,10 +89,10 @@
       "first_amount_usd": 3000,
       "step_factor": 1,
       "first_entry": {
-        "mode": "market",
+        "mode": "manual",
         "price": null
       },
-      "note": "미국 반도체 ETF"
+      "note": "미국 반도체 ETF · 1차까지 익절되면 새 1차 재진입 차단(12-17, first_entry=manual)"
     }
   ]
 }
