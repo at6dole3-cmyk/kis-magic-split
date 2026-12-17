@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:48:00.000Z",
+  "updated_at": "2026-12-17T15:04:53.707Z",
   "mode": {
     "env": "REAL",
     "dry_run": false
@@ -62,7 +62,7 @@
       "step_target_pcts": {
         "1": 100
       },
-      "max_step": 10,
+      "max_step": 20,
       "sizing": "amount",
       "first_amount_usd": 3000,
       "step_factor": 1,
