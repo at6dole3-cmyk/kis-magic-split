@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T06:47:20+09:00",
+  "updated_at": "2026-12-22T06:49:10+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,9 +15,9 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 117989.87,
-    "value_usd": 120061.84,
-    "pnl_usd": 2071.97,
-    "return_pct": 1.76,
+    "value_usd": 120053.7,
+    "pnl_usd": 2063.83,
+    "return_pct": 1.75,
     "realized_pnl_usd": 583.13,
     "filled_count": 12.0,
     "symbols": 3.0
@@ -26,9 +26,9 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 677.73,
+      "price": 677.68,
       "prev_close": 676.7188,
-      "change_pct": 0.15,
+      "change_pct": 0.14,
       "first_base_price": 652.53,
       "started": true,
       "steps": [
@@ -65,7 +65,7 @@
           "qty": 7,
           "cost_usd": 4759.42,
           "target_price": 1362.32,
-          "net_pct": -0.5,
+          "net_pct": -0.51,
           "opened_at": "2026-11-10T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -78,7 +78,7 @@
           "qty": 4,
           "cost_usd": 2642.84,
           "target_price": 1323.83,
-          "net_pct": 2.39,
+          "net_pct": 2.38,
           "opened_at": "2026-11-17T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T06:47:09+09:00",
+      "last_run_at": "2026-12-22T06:48:59+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,9 +312,9 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 731.8199,
+      "price": 731.73,
       "prev_close": 727.39,
-      "change_pct": 0.61,
+      "change_pct": 0.6,
       "first_base_price": 734.11,
       "started": true,
       "steps": [
@@ -325,7 +325,7 @@
           "qty": 4,
           "cost_usd": 2936.44,
           "target_price": 1470.9,
-          "net_pct": -0.49,
+          "net_pct": -0.51,
           "opened_at": "2026-11-05T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -338,7 +338,7 @@
           "qty": 3,
           "cost_usd": 2225.07,
           "target_price": 1486.09,
-          "net_pct": -1.51,
+          "net_pct": -1.52,
           "opened_at": "2026-11-09T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -351,7 +351,7 @@
           "qty": 4,
           "cost_usd": 2911.9,
           "target_price": 1458.61,
-          "net_pct": 0.35,
+          "net_pct": 0.33,
           "opened_at": "2026-11-18T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -364,7 +364,7 @@
           "qty": 4,
           "cost_usd": 2858.48,
           "target_price": 1431.85,
-          "net_pct": 2.22,
+          "net_pct": 2.21,
           "opened_at": "2026-12-11T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T06:47:09+09:00",
+      "last_run_at": "2026-12-22T06:48:59+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T06:47:09+09:00",
+      "last_run_at": "2026-12-22T06:48:59+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
