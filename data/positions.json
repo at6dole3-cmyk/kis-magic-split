@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:17:09+09:00",
+  "updated_at": "2026-12-21T16:19:09+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-21T16:16:55+09:00",
+      "last_run_at": "2026-12-21T16:18:58+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-21T16:16:55+09:00",
+      "last_run_at": "2026-12-21T16:18:58+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-21T16:16:55+09:00",
+      "last_run_at": "2026-12-21T16:18:58+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
