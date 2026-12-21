@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T07:20:53+09:00",
+  "updated_at": "2026-12-22T07:22:47+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 117989.87,
-    "value_usd": 119898.9,
-    "pnl_usd": 1909.02,
+    "value_usd": 119898.41,
+    "pnl_usd": 1908.54,
     "return_pct": 1.62,
     "realized_pnl_usd": 583.13,
     "filled_count": 12.0,
@@ -26,7 +26,7 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 677.005,
+      "price": 677.0,
       "prev_close": 676.7188,
       "change_pct": 0.04,
       "first_base_price": 652.53,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T07:20:41+09:00",
+      "last_run_at": "2026-12-22T07:22:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,7 +312,7 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 731.4099,
+      "price": 731.3995,
       "prev_close": 727.39,
       "change_pct": 0.55,
       "first_base_price": 734.11,
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T07:20:41+09:00",
+      "last_run_at": "2026-12-22T07:22:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -613,7 +613,7 @@
     "SOXX": {
       "symbol": "SOXX",
       "name": "미국 반도체 ETF (iShares)",
-      "price": 146.257,
+      "price": 146.26,
       "prev_close": 148.74,
       "change_pct": -1.67,
       "first_base_price": 142.4197,
@@ -665,7 +665,7 @@
           "qty": 20,
           "cost_usd": 2948.91,
           "target_price": 295.43,
-          "net_pct": -0.99,
+          "net_pct": -0.98,
           "opened_at": "2026-11-14T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T07:20:41+09:00",
+      "last_run_at": "2026-12-22T07:22:35+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
