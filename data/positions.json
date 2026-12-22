@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T15:51:40+09:00",
+  "updated_at": "2026-12-22T15:53:45+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -12,7 +12,7 @@
   "pending_sell_usd": 0.0,
   "cash_total_usd": 9410.29,
   "open_orders": [],
-  "open_orders_error": "",
+  "open_orders_error": "토큰 발급 실패 HTTP 403: None None",
   "totals": {
     "cost_usd": 117989.87,
     "value_usd": 119906.74,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T15:51:29+09:00",
+      "last_run_at": "2026-12-22T15:53:31+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-22T15:51:29+09:00",
+      "last_run_at": "2026-12-22T15:53:31+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-22T15:51:29+09:00",
+      "last_run_at": "2026-12-22T15:53:31+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
