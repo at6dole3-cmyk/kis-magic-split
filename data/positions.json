@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:30:38+09:00",
+  "updated_at": "2026-12-23T08:32:28+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,9 +15,9 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 121289.02,
-    "pnl_usd": 364.28,
-    "return_pct": 0.3,
+    "value_usd": 121309.47,
+    "pnl_usd": 384.73,
+    "return_pct": 0.32,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
     "symbols": 3.0
@@ -26,9 +26,9 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 670.0,
+      "price": 670.1516,
       "prev_close": 677.99,
-      "change_pct": -1.18,
+      "change_pct": -1.16,
       "first_base_price": 652.53,
       "started": true,
       "steps": [
@@ -39,7 +39,7 @@
           "qty": 4,
           "cost_usd": 2610.12,
           "target_price": 1307.45,
-          "net_pct": 2.49,
+          "net_pct": 2.51,
           "opened_at": "2026-11-05T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -52,7 +52,7 @@
           "qty": 121,
           "cost_usd": 79794.66,
           "target_price": 1321.33,
-          "net_pct": 1.41,
+          "net_pct": 1.44,
           "opened_at": "2026-11-06T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -65,7 +65,7 @@
           "qty": 7,
           "cost_usd": 4759.42,
           "target_price": 1362.32,
-          "net_pct": -1.64,
+          "net_pct": -1.62,
           "opened_at": "2026-11-10T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -78,7 +78,7 @@
           "qty": 4,
           "cost_usd": 2642.84,
           "target_price": 681.78,
-          "net_pct": 1.22,
+          "net_pct": 1.24,
           "opened_at": "2026-11-17T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T08:30:26+09:00",
+      "last_run_at": "2026-12-23T08:32:17+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,9 +312,9 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 729.11,
+      "price": 729.1,
       "prev_close": 731.48,
-      "change_pct": -0.32,
+      "change_pct": -0.33,
       "first_base_price": 734.11,
       "started": true,
       "steps": [
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T08:30:26+09:00",
+      "last_run_at": "2026-12-23T08:32:17+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T08:30:26+09:00",
+      "last_run_at": "2026-12-23T08:32:17+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
