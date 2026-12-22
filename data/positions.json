@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:54:40+09:00",
+  "updated_at": "2026-12-23T06:56:37+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 121422.47,
-    "pnl_usd": 497.73,
+    "value_usd": 121420.51,
+    "pnl_usd": 495.77,
     "return_pct": 0.41,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -26,7 +26,7 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 670.67,
+      "price": 670.66,
       "prev_close": 677.99,
       "change_pct": -1.08,
       "first_base_price": 652.53,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T06:54:28+09:00",
+      "last_run_at": "2026-12-23T06:56:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,9 +312,9 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 729.2,
+      "price": 729.16,
       "prev_close": 731.48,
-      "change_pct": -0.31,
+      "change_pct": -0.32,
       "first_base_price": 734.11,
       "started": true,
       "steps": [
@@ -325,7 +325,7 @@
           "qty": 4,
           "cost_usd": 2936.44,
           "target_price": 1470.9,
-          "net_pct": -0.85,
+          "net_pct": -0.86,
           "opened_at": "2026-11-05T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -338,7 +338,7 @@
           "qty": 3,
           "cost_usd": 2225.07,
           "target_price": 1486.09,
-          "net_pct": -1.86,
+          "net_pct": -1.87,
           "opened_at": "2026-11-09T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -351,7 +351,7 @@
           "qty": 4,
           "cost_usd": 2911.9,
           "target_price": 751.19,
-          "net_pct": -0.01,
+          "net_pct": -0.02,
           "opened_at": "2026-11-18T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T06:54:28+09:00",
+      "last_run_at": "2026-12-23T06:56:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T06:54:28+09:00",
+      "last_run_at": "2026-12-23T06:56:25+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
