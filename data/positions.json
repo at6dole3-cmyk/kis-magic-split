@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:12:51+09:00",
+  "updated_at": "2026-12-23T10:15:27+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
     "run_mode": "live-data"
   },
-  "cash_usd": 16479.73,
-  "cash_d2_usd": 16479.73,
+  "cash_usd": 6479.73,
+  "cash_d2_usd": 6479.73,
   "pending_buy_usd": 0.0,
   "pending_sell_usd": 0.0,
-  "cash_total_usd": 16479.73,
+  "cash_total_usd": 6479.73,
   "open_orders": [],
   "open_orders_error": "",
   "totals": {
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:12:39+09:00",
+      "last_run_at": "2026-12-23T10:15:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-23T10:12:39+09:00",
+      "last_run_at": "2026-12-23T10:15:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-23T10:12:39+09:00",
+      "last_run_at": "2026-12-23T10:15:15+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
