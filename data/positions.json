@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T03:46:14+09:00",
+  "updated_at": "2026-12-25T03:47:39+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": false,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 122748.41,
-    "pnl_usd": 1823.66,
+    "value_usd": 122745.53,
+    "pnl_usd": 1820.79,
     "return_pct": 1.51,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -26,7 +26,7 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 679.46,
+      "price": 679.44,
       "prev_close": 677.26,
       "change_pct": 0.32,
       "first_base_price": 652.53,
@@ -39,7 +39,7 @@
           "qty": 4,
           "cost_usd": 2610.12,
           "target_price": 1307.45,
-          "net_pct": 3.94,
+          "net_pct": 3.93,
           "opened_at": "2026-11-05T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -52,7 +52,7 @@
           "qty": 121,
           "cost_usd": 79794.66,
           "target_price": 1321.33,
-          "net_pct": 2.85,
+          "net_pct": 2.84,
           "opened_at": "2026-11-06T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-25T03:46:05+09:00",
+      "last_run_at": "2026-12-25T03:47:32+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,7 +312,7 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 739.42,
+      "price": 739.4326,
       "prev_close": 734.44,
       "change_pct": 0.68,
       "first_base_price": 734.11,
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-25T03:46:05+09:00",
+      "last_run_at": "2026-12-25T03:47:32+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -613,7 +613,7 @@
     "SOXX": {
       "symbol": "SOXX",
       "name": "미국 반도체 ETF (iShares)",
-      "price": 141.3425,
+      "price": 141.34,
       "prev_close": 143.13,
       "change_pct": -1.25,
       "first_base_price": 142.4197,
@@ -639,7 +639,7 @@
           "qty": 19,
           "cost_usd": 2987.56,
           "target_price": 315.06,
-          "net_pct": -10.27,
+          "net_pct": -10.28,
           "opened_at": "2026-11-12T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -665,7 +665,7 @@
           "qty": 20,
           "cost_usd": 2948.91,
           "target_price": 155.11,
-          "net_pct": -4.31,
+          "net_pct": -4.32,
           "opened_at": "2026-11-14T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-25T03:46:05+09:00",
+      "last_run_at": "2026-12-25T03:47:32+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
