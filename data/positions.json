@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T07:16:20+09:00",
+  "updated_at": "2026-12-25T07:18:25+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 122785.96,
-    "pnl_usd": 1861.22,
+    "value_usd": 122785.29,
+    "pnl_usd": 1860.55,
     "return_pct": 1.54,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-25T07:16:06+09:00",
+      "last_run_at": "2026-12-25T07:18:14+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,7 +312,7 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 739.85,
+      "price": 739.841,
       "prev_close": 734.44,
       "change_pct": 0.74,
       "first_base_price": 734.11,
@@ -351,7 +351,7 @@
           "qty": 4,
           "cost_usd": 2911.9,
           "target_price": 1458.61,
-          "net_pct": 1.45,
+          "net_pct": 1.44,
           "opened_at": "2026-11-18T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-25T07:16:06+09:00",
+      "last_run_at": "2026-12-25T07:18:14+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -613,7 +613,7 @@
     "SOXX": {
       "symbol": "SOXX",
       "name": "미국 반도체 ETF (iShares)",
-      "price": 141.2829,
+      "price": 141.279,
       "prev_close": 143.13,
       "change_pct": -1.29,
       "first_base_price": 142.4197,
@@ -665,7 +665,7 @@
           "qty": 20,
           "cost_usd": 2948.91,
           "target_price": 155.11,
-          "net_pct": -4.35,
+          "net_pct": -4.36,
           "opened_at": "2026-11-14T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-25T07:16:06+09:00",
+      "last_run_at": "2026-12-25T07:18:14+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
