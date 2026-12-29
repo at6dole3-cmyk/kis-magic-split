@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:00:04+09:00",
+  "updated_at": "2026-12-29T10:02:50+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 122875.76,
-    "pnl_usd": 1951.02,
+    "value_usd": 122869.97,
+    "pnl_usd": 1945.23,
     "return_pct": 1.61,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -26,9 +26,9 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 678.9026,
+      "price": 678.86,
       "prev_close": 680.84,
-      "change_pct": -0.28,
+      "change_pct": -0.29,
       "first_base_price": 652.53,
       "started": true,
       "steps": [
@@ -52,7 +52,7 @@
           "qty": 121,
           "cost_usd": 79794.66,
           "target_price": 1321.33,
-          "net_pct": 2.76,
+          "net_pct": 2.75,
           "opened_at": "2026-11-06T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -65,7 +65,7 @@
           "qty": 7,
           "cost_usd": 4759.42,
           "target_price": 1362.32,
-          "net_pct": -0.33,
+          "net_pct": -0.34,
           "opened_at": "2026-11-10T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -78,7 +78,7 @@
           "qty": 4,
           "cost_usd": 2642.84,
           "target_price": 1323.83,
-          "net_pct": 2.57,
+          "net_pct": 2.56,
           "opened_at": "2026-11-17T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T09:59:53+09:00",
+      "last_run_at": "2026-12-29T10:02:39+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -302,9 +302,9 @@
       "qty_mismatch_warning": "",
       "broker_qty": 136,
       "expected_qty": 136,
-      "ma20": 658.4125,
-      "rsi14": 63.62,
-      "atr_pct": 2.12,
+      "ma20": 657.0285,
+      "rsi14": 59.8,
+      "atr_pct": 2.16,
       "eff_drop_pct": null,
       "eff_target_pct": null,
       "ma20_side": ""
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-29T09:59:53+09:00",
+      "last_run_at": "2026-12-29T10:02:39+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-29T09:59:53+09:00",
+      "last_run_at": "2026-12-29T10:02:39+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
