@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T07:48:25+09:00",
+  "updated_at": "2026-12-30T07:50:35+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 121675.0,
-    "pnl_usd": 750.26,
+    "value_usd": 121674.85,
+    "pnl_usd": 750.11,
     "return_pct": 0.62,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T07:48:14+09:00",
+      "last_run_at": "2026-12-30T07:50:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -312,7 +312,7 @@
     "SPY": {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 735.76,
+      "price": 735.75,
       "prev_close": 738.58,
       "change_pct": -0.38,
       "first_base_price": 734.11,
@@ -351,7 +351,7 @@
           "qty": 4,
           "cost_usd": 2911.9,
           "target_price": 1458.61,
-          "net_pct": 0.89,
+          "net_pct": 0.88,
           "opened_at": "2026-11-18T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-30T07:48:14+09:00",
+      "last_run_at": "2026-12-30T07:50:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-30T07:48:14+09:00",
+      "last_run_at": "2026-12-30T07:50:23+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
