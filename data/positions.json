@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:52:54+09:00",
+  "updated_at": "2027-01-01T08:54:51+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,9 +15,9 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 119275.42,
-    "pnl_usd": -1649.32,
-    "return_pct": -1.36,
+    "value_usd": 119268.62,
+    "pnl_usd": -1656.12,
+    "return_pct": -1.37,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
     "symbols": 3.0
@@ -26,7 +26,7 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 661.88,
+      "price": 661.83,
       "prev_close": 669.63,
       "change_pct": -1.16,
       "first_base_price": 652.53,
@@ -39,7 +39,7 @@
           "qty": 4,
           "cost_usd": 2610.12,
           "target_price": 1307.45,
-          "net_pct": 1.25,
+          "net_pct": 1.24,
           "opened_at": "2026-11-05T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -65,7 +65,7 @@
           "qty": 7,
           "cost_usd": 4759.42,
           "target_price": 1362.32,
-          "net_pct": -2.83,
+          "net_pct": -2.84,
           "opened_at": "2026-11-10T23:30:00+09:00",
           "order_id": "",
           "source": "manual",
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2027-01-01T08:52:44+09:00",
+      "last_run_at": "2027-01-01T08:54:40+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2027-01-01T08:52:44+09:00",
+      "last_run_at": "2027-01-01T08:54:40+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2027-01-01T08:52:44+09:00",
+      "last_run_at": "2027-01-01T08:54:40+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
