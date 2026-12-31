@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:51:15+09:00",
+  "updated_at": "2026-12-31T09:53:54+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -15,8 +15,8 @@
   "open_orders_error": "",
   "totals": {
     "cost_usd": 120924.74,
-    "value_usd": 120750.55,
-    "pnl_usd": -174.19,
+    "value_usd": 120750.62,
+    "pnl_usd": -174.12,
     "return_pct": -0.14,
     "realized_pnl_usd": 583.13,
     "filled_count": 13.0,
@@ -26,7 +26,7 @@
     "QQQ": {
       "symbol": "QQQ",
       "name": "인베스코 QQQ ETF",
-      "price": 669.5017,
+      "price": 669.5022,
       "prev_close": 674.72,
       "change_pct": -0.77,
       "first_base_price": 652.53,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-31T09:51:04+09:00",
+      "last_run_at": "2026-12-31T09:53:43+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2026-12-31T09:51:04+09:00",
+      "last_run_at": "2026-12-31T09:53:43+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2026-12-31T09:51:04+09:00",
+      "last_run_at": "2026-12-31T09:53:43+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
