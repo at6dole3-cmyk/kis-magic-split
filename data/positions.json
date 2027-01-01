@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:34:24+09:00",
+  "updated_at": "2027-01-01T11:37:12+09:00",
   "mode": {
     "env": "REAL",
     "dry_run": true,
@@ -294,7 +294,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2027-01-01T11:34:13+09:00",
+      "last_run_at": "2027-01-01T11:37:01+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -302,9 +302,9 @@
       "qty_mismatch_warning": "",
       "broker_qty": 136,
       "expected_qty": 136,
-      "ma20": 659.222,
-      "rsi14": 56.31,
-      "atr_pct": 2.11,
+      "ma20": 659.035,
+      "rsi14": 63.33,
+      "atr_pct": 1.99,
       "eff_drop_pct": null,
       "eff_target_pct": null,
       "ma20_side": ""
@@ -595,7 +595,7 @@
           "text": "SPY 5차 익절 조건 도달 — 수동 모드(M) 알림"
         }
       ],
-      "last_run_at": "2027-01-01T11:34:13+09:00",
+      "last_run_at": "2027-01-01T11:37:01+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -603,9 +603,9 @@
       "qty_mismatch_warning": "",
       "broker_qty": 15,
       "expected_qty": 15,
-      "ma20": 722.6575,
-      "rsi14": 52.26,
-      "atr_pct": 1.51,
+      "ma20": 721.885,
+      "rsi14": 60.76,
+      "atr_pct": 1.41,
       "eff_drop_pct": null,
       "eff_target_pct": null,
       "ma20_side": ""
@@ -816,7 +816,7 @@
         }
       ],
       "alerts": [],
-      "last_run_at": "2027-01-01T11:34:13+09:00",
+      "last_run_at": "2027-01-01T11:37:01+09:00",
       "auto": true,
       "manual_lock": false,
       "manual_lock_reason": "",
@@ -824,9 +824,9 @@
       "qty_mismatch_warning": "",
       "broker_qty": 137,
       "expected_qty": 137,
-      "ma20": 138.6225,
-      "rsi14": 52.05,
-      "atr_pct": 4.62,
+      "ma20": 138.348,
+      "rsi14": 56.85,
+      "atr_pct": 4.42,
       "eff_drop_pct": null,
       "eff_target_pct": null,
       "ma20_side": ""
